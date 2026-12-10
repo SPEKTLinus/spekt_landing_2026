@@ -1,0 +1,9 @@
+// Cloudflare Workers (statiska filer). Ersätter vercel.json; Vercel ligger kvar en vecka som reserv.
+{
+  "name": "spekt-landing",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": ".",
+    "html_handling": "auto-trailing-slash"
+  }
+}
