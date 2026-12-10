@@ -1,0 +1,5 @@
+/agents https://aimotorn.se/ 307
+/agents/ https://aimotorn.se/ 307
+/outreach https://app.spekt.se/ 307
+/outreach/ https://app.spekt.se/ 307
+/outreach/* https://app.spekt.se/:splat 307
