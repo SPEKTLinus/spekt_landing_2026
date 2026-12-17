@@ -1,6 +1,6 @@
 # Spekt
 
-> Spekt AB är en byrå med sju fristående tjänster för svenska företag: Företagsdata (företagslistor att sälja på), AI-motorn (Prospekteringsmotorn och Mötesmotorn: bokade B2B-möten åt säljteam, på aimotorn.se), Säljcoachen (feedback på inspelade säljmöten), Spaceview (3D-skanning av lokaler), hemsidor, system och appar samt utbildning i AI, webb och försäljning. Kunden väljer det den behöver; varje tjänst fungerar för sig. Säljare i grunden med femton år i sälj och affär, AI som verktyg. Löttorp på Öland, kunder i hela Sverige. Org.nr 559249-6847.
+> Spekt AB är en byrå med sju fristående tjänster för svenska företag: Företagsdata (företagslistor att sälja på), AI-motorn (Kartläggning, Utskick, Bearbetning och Möten: B2B-möten åt säljteam, på aimotorn.se), Säljcoachen (feedback på inspelade säljmöten), Spaceview (3D-skanning av lokaler), hemsidor, system och appar samt utbildning i AI, webb och försäljning. Kunden väljer det den behöver; varje tjänst fungerar för sig. Säljare i grunden med femton år i sälj och affär, AI som verktyg. Löttorp på Öland, kunder i hela Sverige. Org.nr 559249-6847.
 
 ## Det här gör vi
 
@@ -35,7 +35,7 @@ Spaceview, AI-motorn och Företagsdata har egna priser och villkor på respektiv
 ## Mer från Spekt
 
 - [Spaceview](https://www.spaceview.se/) — lokaler i 3D, skanning och konferensförsäljning. Sammanfattning för AI-tjänster: https://www.spaceview.se/llms.txt
-- [AI-motorn](https://aimotorn.se/) — Prospekteringsmotorn och Mötesmotorn: kvalificerade B2B-möten varje vecka. Sammanfattning för AI-tjänster: https://aimotorn.se/llms.txt
+- [AI-motorn](https://aimotorn.se/) — fyra nivåer, Kartläggning, Utskick, Bearbetning och Möten: kvalificerade B2B-möten varje vecka. Sammanfattning för AI-tjänster: https://aimotorn.se/llms.txt
 - [Företagsdata](https://foretagsdata.spekt.se/) — Sveriges företagsregister som egen app. Sammanfattning för AI-tjänster: https://foretagsdata.spekt.se/llms.txt
 - [PinSetter](https://pinsetter.se/) — röststyrd golfscoring för iPhone och Apple Watch.
 
