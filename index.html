@@ -41,11 +41,11 @@
         "logo": { "@type": "ImageObject", "url": "https://spekt.se/logga-512.png", "width": 512, "height": 512 },
         "image": "https://spekt.se/delningsbild.png",
         "email": "linus@spekt.se",
-        "description": "SPEKT AB är en byrå med sju fristående tjänster för svenska företag: Företagsdata (Sveriges företagsregister som egen app), AI-motorn (Kartläggning, Utskick, Bearbetning och Möten: kvalificerade B2B-möten), Säljcoachen (feedback på inspelade säljmöten), Spaceview (3D-visning av lokaler), hemsidor, system och appar samt Utbildning. Löttorp, Öland, kunder i hela Sverige.",
+        "description": "SPEKT AB är en byrå med åtta fristående tjänster för svenska företag: Företagsdata (Sveriges företagsregister som egen app), AI-motorn (Kartläggning, Utskick, Bearbetning och Möten: kvalificerade B2B-möten), Säljcoachen (feedback på inspelade säljmöten), Spaceview (3D-visning av lokaler), hemsidor, system och appar, Utbildning samt Säkerhetskoll (säkerhetsgranskning av webbplatsen, på klarspråk). Löttorp, Öland, kunder i hela Sverige.",
         "slogan": "Behovsanpassade lösningar",
         "areaServed": { "@type": "Country", "name": "Sverige" },
         "address": { "@type": "PostalAddress", "addressLocality": "Löttorp", "addressRegion": "Öland", "addressCountry": "SE" },
-        "knowsAbout": ["3D-skanning", "3D-visning av lokaler", "Konferensförsäljning", "Systemutveckling", "Apputveckling", "Interna verktyg", "CRM", "Hemsidor", "SEO", "GEO (generativ sökmotoroptimering)", "iOS", "Outreach", "B2B-mötesbokning", "Säljcoachning", "Företagsdata"],
+        "knowsAbout": ["3D-skanning", "3D-visning av lokaler", "Konferensförsäljning", "Systemutveckling", "Apputveckling", "Interna verktyg", "CRM", "Hemsidor", "SEO", "GEO (generativ sökmotoroptimering)", "iOS", "Outreach", "B2B-mötesbokning", "Säljcoachning", "Företagsdata", "Säkerhetsgranskning av webbplatser"],
         "knowsLanguage": "sv",
         "contactPoint": { "@type": "ContactPoint", "contactType": "sales", "email": "linus@spekt.se", "availableLanguage": "sv" },
         "sameAs": [
@@ -53,6 +53,7 @@
           "https://aimotorn.se/",
           "https://foretagsdata.spekt.se/",
           "https://education.spekt.se/",
+          "https://sakerhet.spekt.se/",
           "https://pinsetter.se/"
         ],
         "brand": [
@@ -80,7 +81,7 @@
         "isPartOf": { "@id": "https://spekt.se/#webbplats" },
         "about": { "@id": "https://spekt.se/#organisation" },
         "primaryImageOfPage": "https://spekt.se/delningsbild.png",
-        "dateModified": "2026-12-03"
+        "dateModified": "2026-12-20"
       },
       {
         "@type": "Service",
@@ -150,6 +151,17 @@
         "availableLanguage": "sv"
       },
       {
+        "@type": "Service",
+        "@id": "https://spekt.se/#sakerhetskoll",
+        "name": "Säkerhetskoll från Spekt",
+        "serviceType": "Säkerhetsgranskning av webbplatser",
+        "description": "Säkerhetskoll från Spekt granskar företagets webbplats, domän och mejlinställningar så som en utomstående ser dem: kryptering och certifikat, om någon annan kan skicka mejl i företagets namn, bortglömda adresser, system och versioner som syns utåt, öppna filer och inloggningar samt webbläsarens skydd. Granskningen belastar inte webbplatsen och ändrar ingenting, och görs bara med kundens skriftliga tillstånd. Rapporten är skriven på klarspråk: vad som hittades, varför det spelar roll och vad som ska göras åt det. Pris på offert.",
+        "url": "https://sakerhet.spekt.se/",
+        "provider": { "@id": "https://spekt.se/#organisation" },
+        "areaServed": { "@type": "Country", "name": "Sverige" },
+        "availableLanguage": "sv"
+      },
+      {
         "@type": "Product",
         "@id": "https://spekt.se/#foretagsdata",
         "name": "Företagsdata",
@@ -189,6 +201,7 @@
       <a href="#saljcoachen">Säljcoachen</a>
       <a href="https://foretagsdata.spekt.se/">Företagsdata</a>
       <a href="https://education.spekt.se/">Utbildning</a>
+      <a href="https://sakerhet.spekt.se/">Säkerhetskoll</a>
       <a href="#kontakt">Kontakt</a>
     </nav>
     <button class="burgare" aria-label="Meny" aria-expanded="false" aria-controls="mobilmeny">
@@ -202,6 +215,7 @@
     <a href="#saljcoachen">Säljcoachen</a>
     <a href="https://foretagsdata.spekt.se/">Företagsdata</a>
     <a href="https://education.spekt.se/">Utbildning</a>
+    <a href="https://sakerhet.spekt.se/">Säkerhetskoll</a>
     <a href="#kontakt">Kontakt</a>
   </nav>
 </header>
@@ -246,6 +260,9 @@
         <li><a href="#utbildning">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 9l10-5 10 5-10 5-10-5zM6 11v5c0 1.5 2.7 3 6 3s6-1.5 6-3v-5M22 9v6"/></svg>
           <span>Utbildning<small>Kurser i AI, webb och försäljning</small></span></a></li>
+        <li><a href="https://sakerhet.spekt.se/">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4.5 6v5.5c0 4.6 3.1 8.2 7.5 9.5 4.4-1.3 7.5-4.9 7.5-9.5V6L12 3z"/><path d="m8.8 12 2.3 2.3 4.1-4.6"/></svg>
+          <span>Säkerhetskoll<small>Säkerhetsgranskning av din webbplats, på klarspråk</small></span></a></li>
       </ul>
     </nav>
   </div>
@@ -508,6 +525,7 @@
       <a href="#hemsidor">Hemsidor</a>
       <a href="#system">System &amp; appar</a>
       <a href="https://education.spekt.se/">Utbildning</a>
+      <a href="https://sakerhet.spekt.se/">Säkerhetskoll</a>
       <a href="https://pinsetter.se">PinSetter</a>
       <a href="/integritet">Integritet</a>
       <a href="/integritet#kakor" data-samtycke>Cookies</a>

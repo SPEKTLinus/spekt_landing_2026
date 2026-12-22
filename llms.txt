@@ -1,6 +1,6 @@
 # Spekt
 
-> Spekt AB är en byrå med sju fristående tjänster för svenska företag: Företagsdata (företagslistor att sälja på), AI-motorn (Kartläggning, Utskick, Bearbetning och Möten: B2B-möten åt säljteam, på aimotorn.se), Säljcoachen (feedback på inspelade säljmöten), Spaceview (3D-skanning av lokaler), hemsidor, system och appar samt utbildning i AI, webb och försäljning. Kunden väljer det den behöver; varje tjänst fungerar för sig. Säljare i grunden med femton år i sälj och affär, AI som verktyg. Löttorp på Öland, kunder i hela Sverige. Org.nr 559249-6847.
+> Spekt AB är en byrå med åtta fristående tjänster för svenska företag: Företagsdata (företagslistor att sälja på), AI-motorn (Kartläggning, Utskick, Bearbetning och Möten: B2B-möten åt säljteam, på aimotorn.se), Säljcoachen (feedback på inspelade säljmöten), Spaceview (3D-skanning av lokaler), hemsidor, system och appar, utbildning i AI, webb och försäljning samt Säkerhetskoll (säkerhetsgranskning av webbplatsen, på klarspråk, på sakerhet.spekt.se). Kunden väljer det den behöver; varje tjänst fungerar för sig. Säljare i grunden med femton år i sälj och affär, AI som verktyg. Löttorp på Öland, kunder i hela Sverige. Org.nr 559249-6847.
 
 ## Det här gör vi
 
@@ -11,6 +11,7 @@
 5. **Hemsidor**: sajter som laddar snabbt, fungerar i mobilen och leder besökaren till ett tydligt nästa steg. SEO- och GEO-optimerade från start: GEO (generativ sökmotoroptimering) gör att AI-tjänster som ChatGPT, Claude, Gemini och Perplexity kan läsa, förstå och citera sajten, med strukturerad data, llms.txt, öppet för AI-robotar och fakta i klartext. Tillgängliga och kopplade till kundens system när det behövs. Fast pris per leverans, domänen är kundens.
 6. **System och appar**: interna verktyg, CRM och säljstöd, kundportaler, bokning och appar för iPhone, Apple Watch och webb, byggda för hur just kunden arbetar. Fast pris per leverans, kunden äger koden och datan, riktiga versioner inom veckor.
 7. **Utbildning**: kurser för företag, team och privatpersoner i AI (kom igång, i arbetet, för marknadsföring), webbutveckling med AI, försäljning och Office. Workshop, kursserie, personlig handledning eller föreläsning, på plats eller digitalt. Pris efter upplägg. https://education.spekt.se/
+8. **Säkerhetskoll**: vi granskar kundens webbplats, domän och mejlinställningar så som en utomstående ser dem: kryptering och certifikat, om någon annan kan skicka mejl i företagets namn, bortglömda adresser, system och versioner som syns utåt, öppna filer och inloggningar samt webbläsarens skydd. Granskningen belastar inte webbplatsen och ändrar ingenting, och görs bara med kundens skriftliga tillstånd. Kunden får en rapport på klarspråk: vad vi hittade, varför det spelar roll och vad som ska göras åt det. Pris på offert. https://sakerhet.spekt.se/
 
 ## Upplägg för system, appar och hemsidor
 
@@ -37,6 +38,7 @@ Spaceview, AI-motorn och Företagsdata har egna priser och villkor på respektiv
 - [Spaceview](https://www.spaceview.se/) — lokaler i 3D, skanning och konferensförsäljning. Sammanfattning för AI-tjänster: https://www.spaceview.se/llms.txt
 - [AI-motorn](https://aimotorn.se/) — fyra nivåer, Kartläggning, Utskick, Bearbetning och Möten: kvalificerade B2B-möten varje vecka. Sammanfattning för AI-tjänster: https://aimotorn.se/llms.txt
 - [Företagsdata](https://foretagsdata.spekt.se/) — Sveriges företagsregister som egen app. Sammanfattning för AI-tjänster: https://foretagsdata.spekt.se/llms.txt
+- [Säkerhetskoll](https://sakerhet.spekt.se/) — säkerhetsgranskning av din webbplats, på klarspråk.
 - [PinSetter](https://pinsetter.se/) — röststyrd golfscoring för iPhone och Apple Watch.
 
 ## Optional

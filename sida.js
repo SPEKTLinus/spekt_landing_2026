@@ -41,7 +41,7 @@
     if (inne) knapp.focus();
   });
   // menyn hör bara till mobilläget — stäng den om fönstret breddas förbi brytpunkten
-  var mobil = matchMedia("(max-width: 720px)");
+  var mobil = matchMedia("(max-width: 820px)");
   function brytpunkt() { if (!mobil.matches) satt(false); }
   if (mobil.addEventListener) mobil.addEventListener("change", brytpunkt);
   else mobil.addListener(brytpunkt);
