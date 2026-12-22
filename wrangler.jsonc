@@ -5,5 +5,9 @@
   "assets": {
     "directory": ".",
     "html_handling": "auto-trailing-slash"
-  }
+  },
+  // Förhandsvisning per gren: för en PR-gren kör Cloudflare `npx wrangler preview`, som kräver blocket även när det är tomt.
+  // Utan det blev kontrollen Workers Builds: spekt-landing röd på varje PR. Sajten har inga variabler eller bindningar,
+  // så blocket är tomt. Bygget från main (`npx wrangler deploy`) läser inte blocket.
+  "previews": {}
 }
