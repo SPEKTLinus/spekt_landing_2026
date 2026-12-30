@@ -40,6 +40,7 @@
   </script>
   <script>document.documentElement.classList.add("js")</script>
   <link rel="stylesheet" href="/stil.css">
+  <link rel="stylesheet" href="/sajt.css">
   <style>
     .text { max-width: 70ch; }
     .text h2 { font-size: 1.3rem; margin: 40px 0 10px; }
@@ -55,12 +56,75 @@
   <div class="yta">
     <a class="marke" href="/" aria-label="Spekt, till startsidan"><img src="/logga-liggande-ljus.svg" alt="Spekt" width="80" height="28"></a>
     <nav class="lankar" aria-label="Huvudmeny">
-      <a href="/#erbjudande">Erbjudande</a>
-      <a href="https://www.spaceview.se/">Spaceview</a>
-      <a href="https://aimotorn.se/">AI-motorn</a>
-      <a href="https://foretagsdata.spekt.se/">Företagsdata</a>
-      <a href="https://education.spekt.se/">Utbildning</a>
-      <a href="https://sakerhet.spekt.se/">Säkerhetskoll</a>
+      <div class="menydel">
+        <button class="menyknapp" type="button" aria-expanded="false" aria-controls="panel-erbjudande">Erbjudande</button>
+        <div class="panel" id="panel-erbjudande"><div class="yta">
+          <div class="tj">
+            <h2>Tjänster: vi gör det åt dig</h2>
+            <ul>
+              <li><a href="/#ai-konsult">AI-konsult<small>Vi hittar var AI sparar tid</small></a></li>
+              <li><a href="/#ai-projektledare">AI-projektledare<small>Vi leder projektet i mål</small></a></li>
+              <li><a href="/#system">AI-utveckling<small>Agenter, system och appar</small></a></li>
+              <li><a href="/#hemsidor">Hemsidor<small>Sajter som säljer</small></a></li>
+              <li><a href="https://aimotorn.se/#tillagg">Mötesbokning<small>Vi bokar mötena åt dig</small></a></li>
+              <li><a href="https://education.spekt.se/">Utbildning<small>AI, webb och försäljning</small></a></li>
+              <li><a href="https://sakerhet.spekt.se/">Säkerhetskoll<small>Din webbplats, granskad</small></a></li>
+            </ul>
+          </div>
+          <div>
+            <h2>Produkter: klara att köpa</h2>
+            <ul>
+              <li><a href="https://aimotorn.se/">AI-motorn<small>Hittar bolagen, skriver mejlen</small></a></li>
+              <li><a href="/saljcoachen">Säljcoachen<small>Feedback efter varje säljmöte</small></a></li>
+              <li><a href="https://foretagsdata.spekt.se/">Företagsdata<small>Alla Sveriges företag, på din dator</small></a></li>
+              <li><a href="https://www.spaceview.se/">Spaceview<small>Lokalen i 3D, innan besöket</small></a></li>
+              <li><a href="https://egnaord.spekt.se/">Med egna ord<small>Din historia, som bok</small></a></li>
+            </ul>
+          </div>
+        </div></div>
+      </div>
+      <div class="menydel">
+        <button class="menyknapp" type="button" aria-expanded="false" aria-controls="panel-portfolio">Portfolio</button>
+        <div class="panel" id="panel-portfolio">
+          <div class="yta fyra-kol">
+            <div>
+              <h2>Spel</h2>
+              <ul>
+                <li><a href="/portfolio#spel">Pinsetter World</a></li>
+                <li><a href="/portfolio#spel">Yatzy för Apple TV</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2>Appar</h2>
+              <ul>
+                <li><a href="/portfolio#appar">PinSetter</a></li>
+                <li><a href="/portfolio#appar">Företagsdata</a></li>
+                <li><a href="/portfolio#appar">Med egna ord</a></li>
+                <li><a href="/portfolio#appar">Rutnät</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2>System</h2>
+              <ul>
+                <li><a href="/portfolio#system">AI-motorn</a></li>
+                <li><a href="/portfolio#system">Säljcoachen</a></li>
+                <li><a href="/portfolio#system">Business hub</a></li>
+                <li><a href="/portfolio#system">PinSetter Insights</a></li>
+              </ul>
+            </div>
+            <div>
+              <h2>Hemsidor</h2>
+              <ul>
+                <li><a href="/portfolio#hemsidor">spaceview.se</a></li>
+                <li><a href="/portfolio#hemsidor">aimotorn.se</a></li>
+                <li><a href="/portfolio#hemsidor">world.pinsetter.se</a></li>
+                <li><a href="/portfolio#hemsidor">pinsetter.se</a></li>
+              </ul>
+            </div>
+          </div>
+          <div class="yta allt"><a href="/portfolio">Se hela portfolion</a></div>
+        </div>
+      </div>
       <a href="/#kontakt">Kontakt</a>
     </nav>
     <button class="burgare" aria-label="Meny" aria-expanded="false" aria-controls="mobilmeny">
@@ -68,12 +132,22 @@
     </button>
   </div>
   <nav class="mobilmeny" id="mobilmeny" aria-label="Huvudmeny">
-    <a href="/#erbjudande">Erbjudande</a>
-    <a href="https://www.spaceview.se/">Spaceview</a>
-    <a href="https://aimotorn.se/">AI-motorn</a>
-    <a href="https://foretagsdata.spekt.se/">Företagsdata</a>
+    <h2>Tjänster</h2>
+    <a href="/#ai-konsult">AI-konsult</a>
+    <a href="/#ai-projektledare">AI-projektledare</a>
+    <a href="/#system">AI-utveckling</a>
+    <a href="/#hemsidor">Hemsidor</a>
+    <a href="https://aimotorn.se/#tillagg">Mötesbokning</a>
     <a href="https://education.spekt.se/">Utbildning</a>
     <a href="https://sakerhet.spekt.se/">Säkerhetskoll</a>
+    <h2>Produkter</h2>
+    <a href="https://aimotorn.se/">AI-motorn</a>
+    <a href="/saljcoachen">Säljcoachen</a>
+    <a href="https://foretagsdata.spekt.se/">Företagsdata</a>
+    <a href="https://www.spaceview.se/">Spaceview</a>
+    <a href="https://egnaord.spekt.se/">Med egna ord</a>
+    <h2>Mer</h2>
+    <a href="/portfolio">Portfolio</a>
     <a href="/#kontakt">Kontakt</a>
   </nav>
 </header>
@@ -104,11 +178,14 @@
   <div class="yta" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;width:100%">
     <div>© Spekt AB · org.nr 559249-6847 · Löttorp, Öland</div>
     <nav aria-label="Sidfot">
-      <a href="https://foretagsdata.spekt.se/">Företagsdata</a>
+      <a href="/portfolio">Portfolio</a>
       <a href="https://aimotorn.se/">AI-motorn</a>
+      <a href="/saljcoachen">Säljcoachen</a>
+      <a href="https://foretagsdata.spekt.se/">Företagsdata</a>
       <a href="https://www.spaceview.se/">Spaceview</a>
+      <a href="https://egnaord.spekt.se/">Med egna ord</a>
+      <a href="/#system">AI-utveckling</a>
       <a href="/#hemsidor">Hemsidor</a>
-      <a href="/#system">System &amp; appar</a>
       <a href="https://education.spekt.se/">Utbildning</a>
       <a href="https://sakerhet.spekt.se/">Säkerhetskoll</a>
       <a href="https://pinsetter.se">PinSetter</a>
