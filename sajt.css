@@ -49,6 +49,22 @@ nav.lankar .panel li a:hover { background: var(--yta-tonad); }
 .mobilmeny a { padding: 10px 24px; min-height: 44px; font-size: 1rem; }
 
 /* ------- startsidan ------- */
+/* rubriken: orden efter "Din AI-" rullar inne i det rosa fältet (sida.js). Utan skript står det "konsult". */
+.hero.bred h1.rull-rubrik { max-width: none; line-height: 1.16; }
+.rull-rubrik .rad { display: block; white-space: nowrap; }
+.rull {
+  display: inline-block; vertical-align: -0.26em; height: 1.14em; line-height: 0.96; overflow: hidden; margin-left: 0.05em;
+  background: var(--markering); color: var(--on-markering); transition: width 0.5s cubic-bezier(0.6, 0, 0.2, 1);
+}
+.rull-ord { display: block; transition: transform 0.5s cubic-bezier(0.6, 0, 0.2, 1); }
+.rull-ord > span { display: block; width: max-content; padding: 0 0.12em 0.18em; }
+html:not(.js) .rull-ord > span + span { display: none; }
+@media (max-width: 620px) {
+  .rull-rubrik .rad { display: inline; }
+  .rull { display: block; width: max-content; margin: 0.04em 0 0; }
+}
+@media (prefers-reduced-motion: reduce) { .rull, .rull-ord { transition: none; } }
+
 .hero { padding-top: 80px; }
 .hero.bred h1 { max-width: 15ch; }
 .hero.kort-hero { padding-bottom: 64px; }

@@ -96,3 +96,36 @@
     delar.forEach(function (d) { if (d.arOppen() && !d.del.contains(e.target)) d.satt(false); });
   });
 })();
+
+// Rubriken på startsidan: konsult, projektledare och utvecklare rullar i det rosa fältet.
+(function () {
+  var falt = document.querySelector(".rull");
+  if (!falt) return;
+  var remsa = falt.querySelector(".rull-ord");
+  var antal = remsa.children.length;
+  var nu = 0, stilla = false;
+  // första ordet ligger även sist, så att varvet rullar vidare åt samma håll
+  remsa.appendChild(remsa.children[0].cloneNode(true));
+  function visa() {
+    falt.style.width = remsa.children[nu].getBoundingClientRect().width + "px";
+    remsa.style.transform = "translateY(" + (-nu * 100 / (antal + 1)) + "%)";
+  }
+  function utanRorelse(gor) {
+    falt.style.transition = remsa.style.transition = "none";
+    gor();
+    falt.offsetWidth;
+    falt.style.transition = remsa.style.transition = "";
+  }
+  utanRorelse(visa);
+  addEventListener("resize", function () { utanRorelse(visa); });
+  if (document.fonts) document.fonts.ready.then(function () { utanRorelse(visa); });
+  if (matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+  falt.addEventListener("pointerenter", function () { stilla = true; });
+  falt.addEventListener("pointerleave", function () { stilla = false; });
+  setInterval(function () {
+    if (stilla || document.hidden) return;
+    if (nu === antal) utanRorelse(function () { nu = 0; visa(); });
+    nu++;
+    visa();
+  }, 2200);
+})();
