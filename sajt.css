@@ -1,0 +1,121 @@
+/* spekt.se: sajtens egna tillägg. stil.css är designsystemet, som systersajterna kopierar orörd. */
+
+.dolt { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* ------- menyn: Erbjudande och Portfolio öppnar varsin panel (sida.js) ------- */
+nav.lankar { align-items: center; gap: 30px; }
+.menyknapp {
+  display: inline-flex; align-items: center; gap: 7px; height: var(--topp-h); padding: 0;
+  background: none; border: 0; cursor: pointer; font: inherit; color: var(--text-svag);
+}
+.menyknapp:hover, .menyknapp[aria-expanded="true"], .menyknapp[aria-current] { color: var(--text); }
+.menyknapp[aria-current] { text-decoration: underline; text-underline-offset: 6px; }
+.menyknapp::after {
+  content: ""; width: 7px; height: 7px; margin-top: -4px;
+  border-right: 1.5px solid; border-bottom: 1.5px solid; transform: rotate(45deg); transition: transform 0.15s ease;
+}
+.menyknapp[aria-expanded="true"]::after { transform: translateY(4px) rotate(225deg); }
+.panel {
+  position: absolute; left: 0; right: 0; top: 100%; visibility: hidden; opacity: 0;
+  max-height: calc(100vh - var(--topp-h)); overflow-y: auto;
+  background: var(--kort); border-top: 1px solid var(--linje); border-bottom: 1px solid var(--linje-stark);
+  transition: opacity 0.12s ease, visibility 0s 0.12s;
+}
+/* utan skript öppnas panelen med hovring eller fokus */
+.panel.oppen, html:not(.js) .menydel:hover .panel, html:not(.js) .menydel:focus-within .panel {
+  visibility: visible; opacity: 1; transition: opacity 0.12s ease;
+}
+.topp .panel .yta {
+  display: grid; grid-template-columns: 1.55fr 1fr; gap: 56px; align-items: start;
+  height: auto; padding-top: 28px; padding-bottom: 30px;
+}
+.topp .panel .fyra-kol { grid-template-columns: repeat(4, 1fr); gap: 32px; padding-bottom: 14px; }
+.topp .panel .allt { display: block; padding-top: 0; padding-bottom: 26px; }
+nav.lankar .panel .allt a { color: var(--text); font-weight: 600; text-decoration: underline; text-underline-offset: 4px; }
+.panel h2, .mobilmeny h2 {
+  font-family: var(--font-mono); font-size: 12px; line-height: 1.5; font-weight: 500; letter-spacing: 1.1px;
+  text-transform: uppercase; color: var(--text-svag); margin: 0 0 8px; max-width: none;
+}
+.panel ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px 24px; }
+.panel .tj ul { grid-template-columns: 1fr 1fr; grid-template-rows: repeat(4, auto); grid-auto-flow: column; }
+nav.lankar .panel li a {
+  display: block; margin-left: -12px; padding: 8px 12px; border-radius: var(--r-kontroll);
+  color: var(--text); font-weight: 600; font-size: 1rem;
+}
+nav.lankar .panel li a:hover { background: var(--yta-tonad); }
+.panel small { display: block; font-weight: 400; font-size: 0.84rem; color: var(--text-svag); }
+
+.mobilmeny h2 { padding: 14px 24px 6px; margin: 0; border-bottom: 1px solid var(--linje); background: var(--papper); }
+.mobilmeny a { padding: 10px 24px; min-height: 44px; font-size: 1rem; }
+
+/* ------- startsidan ------- */
+.hero { padding-top: 80px; }
+.hero.bred h1 { max-width: 15ch; }
+.hero.kort-hero { padding-bottom: 64px; }
+.hero-rad { align-items: end; }
+.bevisrad { margin-top: 48px; }
+
+.tre.ai { grid-template-columns: repeat(3, 1fr); }
+.tre.ai article { padding: 28px 26px; }
+.tre.ai h3 { font-size: 1.375rem; }
+.tre.ai .lista { margin-top: 18px; padding-top: 16px; border-top: 1px solid var(--linje); }
+.fler { list-style: none; margin: 16px 0 0; padding: 0; display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+.fler a { display: block; height: 100%; padding: 20px 22px; background: var(--yta-tonad); border-radius: var(--r-kort); text-decoration: none; }
+.fler a:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.fler b { display: block; font-size: 1.06rem; margin-bottom: 4px; }
+.fler span { display: block; color: var(--text-svag); font-size: 0.92rem; }
+
+.prod { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--linje-stark); }
+.prod li { display: grid; grid-template-columns: 15rem 1fr auto; gap: 32px; align-items: center; padding: 22px 0; border-bottom: 1px solid var(--linje-stark); }
+.prod h3 { margin: 0; font-size: 1.375rem; }
+.prod p { margin: 0; color: var(--text-svag); max-width: 58ch; }
+.prod .knapp { padding: 9px 20px; }
+
+/* ------- portfolion: varje sak säger om den går att köpa, går att titta på eller visar vad vi kan ------- */
+.saker { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+.block > .yta > h2 + .saker { margin-top: 28px; }
+.saker.fyr { grid-template-columns: repeat(4, 1fr); }
+.saker.spel { grid-template-columns: 1.9fr 1fr; }
+.sak { display: flex; flex-direction: column; overflow: hidden; background: var(--kort); border: 1px solid var(--linje-stark); border-radius: var(--r-kort); }
+.sak img { display: block; width: 100%; height: auto; aspect-ratio: 16/10; object-fit: cover; border-bottom: 1px solid var(--linje); }
+.saker.spel .sak img { height: 340px; aspect-ratio: auto; }
+.sak .txt { padding: 20px 22px; flex: 1; }
+.sak h3 { margin: 0 0 6px; font-size: 1.25rem; }
+.sak p { margin: 0; color: var(--text-svag); font-size: 0.95rem; }
+.sak dl { margin: 0; padding: 18px 22px; background: var(--yta-tonad); display: grid; grid-template-columns: 30px 1fr; gap: 8px 10px; font-size: 0.93rem; align-content: start; }
+.saker.fyr .sak dl { aspect-ratio: 16/10; padding: 16px 20px; align-content: center; border-bottom: 1px solid var(--linje); }
+.sak dt { font-family: var(--font-mono); font-size: 12px; line-height: 1.9; color: var(--text-svag); }
+.sak dd { margin: 0; }
+.sak dd.ut { font-weight: 600; }
+.sakfot { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 10px 12px; padding: 0 22px 18px; font-size: 0.93rem; }
+/* smala kort på startsidan: märkningen över länken i alla fyra */
+.urval .sakfot { flex-direction: column; align-items: flex-start; }
+.sakfot a { font-weight: 600; text-underline-offset: 3px; }
+.lage { font-family: var(--font-mono); font-size: 12px; line-height: 20px; padding: 1px 9px; border: 1px solid var(--linje-stark); border-radius: var(--radius-sm); color: var(--text-svag); }
+.lage.kop { background: var(--brand); border-color: var(--brand); color: var(--on-brand); }
+.lage.titta { border-color: var(--text); color: var(--text); }
+.sort { font-family: var(--font-mono); font-size: 12px; letter-spacing: 1.1px; text-transform: uppercase; color: var(--text-svag); margin-bottom: 6px; }
+.hopp { display: flex; flex-wrap: wrap; gap: 10px; margin: 0; padding: 0; list-style: none; }
+.hopp a { display: block; padding: 10px 18px; border: 1px solid var(--kontroll); border-radius: var(--r-kontroll); text-decoration: none; font-weight: 600; }
+.hopp a:hover { background: var(--yta-tonad); }
+
+@media (max-width: 960px) {
+  .topp .panel .yta { gap: 28px; }
+  .fler, .saker.fyr { grid-template-columns: 1fr 1fr; }
+}
+@media (max-width: 860px) {
+  .tre.ai { grid-template-columns: 1fr; }
+  .prod li { grid-template-columns: 1fr; gap: 10px; }
+  .prod .knapp { justify-self: start; margin-top: 6px; }
+}
+@media (max-width: 620px) {
+  .hero { padding-top: 48px; padding-bottom: 48px; }
+  .hero.kort-hero { padding-bottom: 48px; }
+  section.block { padding: 56px 0; }
+  .fler, .saker, .saker.fyr, .saker.spel { grid-template-columns: 1fr; }
+  .fler { gap: 10px; }
+  .saker.spel .sak img { height: auto; aspect-ratio: 16/10; }
+  .saker.fyr .sak dl { aspect-ratio: auto; }
+  .bevisrad { display: grid; grid-template-columns: 1fr 1fr; gap: 22px 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .panel, .panel.oppen, .menyknapp::after { transition: none; } }
