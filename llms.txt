@@ -32,7 +32,7 @@ Spaceview, AI-motorn och Företagsdata har egna priser och villkor på respektiv
 
 Hela portfolion: https://spekt.se/portfolio
 
-- **Spel**: [Pinsetter World](https://world.pinsetter.se/), ett managementspel för Mac där man bygger och driver en golfklubb (går att köpa). Yatzy för Apple TV (visar vad vi kan).
+- **Spel**: [Pinsetter World](https://world.pinsetter.se/), ett managementspel för Mac där man bygger och driver en golfklubb (går att köpa). För Apple TV: Yatzy, Fullgas (kartingrace med kaniner bakom ratten, upp till fyra spelare) och Snake (tolv banor och duell för två). De visar vad vi kan.
 - **Appar**: [PinSetter](https://pinsetter.se/), röststyrd golfapp för iPhone och Apple Watch. [Företagsdata](https://foretagsdata.spekt.se/) för Mac och Windows (går att köpa). [Med egna ord](https://egnaord.spekt.se/) (går att köpa). Rutnät, ett kalkylprogram för Mac (visar vad vi kan).
 - **System**: [AI-motorn](https://aimotorn.se/) och [Säljcoachen](https://spekt.se/saljcoachen) (går att köpa). Business hub, vårt interna säljsystem, och PinSetter Insights, golftränarens verktyg (visar vad vi kan).
 - **Hemsidor**: [spaceview.se](https://www.spaceview.se/), [aimotorn.se](https://aimotorn.se/), [world.pinsetter.se](https://world.pinsetter.se/) och [pinsetter.se](https://pinsetter.se/).
